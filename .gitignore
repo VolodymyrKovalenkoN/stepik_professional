@@ -1,0 +1,208 @@
+# .idea/
+
+.idea/workspace.xml
+.idea/shelf/
+.idea/httpRequests/
+.idea/dataSources/
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/**/dataSources.local.xml
+
+########################################
+# 1. БАЙТКОД / КЭШ PYTHON
+########################################
+__pycache__/
+*.py[cod]
+*$py.class
+
+########################################
+# 2. ВИРТУАЛЬНЫЕ ОКРУЖЕНИЯ
+########################################
+.venv/
+venv/
+env/
+ENV/
+.env/
+.python-version
+# Pipenv
+Pipfile.lock
+# Poetry
+poetry.lock
+# Rye / Hatch
+.rye/
+.hatch/
+# Conda
+.conda/
+.mamba/
+.mambarc
+
+########################################
+# 3. ПАКЕТИРОВАНИЕ / СБОРКА
+########################################
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+*.egg
+MANIFEST
+*.manifest
+*.spec
+
+########################################
+# 4. ИНСТРУМЕНТЫ КАЧЕСТВА / ТЕСТОВЫЕ КЭШИ
+########################################
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.nox/
+.tox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.hypothesis/
+junit.xml
+test-results/
+.benchmarks/
+
+########################################
+# 5. ЛОГИ / ВРЕМЕННЫЕ
+########################################
+logs/
+*.log
+debug.log
+tmp/
+temp/
+scratch/
+*.pid
+*.seed
+
+########################################
+# 6. IDE / РЕДАКТОРЫ
+########################################
+# JetBrains (см. ниже точечный вариант — можно заменить)
+.idea/
+# VS Code
+.vscode/
+*.code-workspace
+# Другие
+.ropeproject/
+.clangd/
+.history/
+
+########################################
+# 7. JUPYTER / IPYTHON
+########################################
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+########################################
+# 8. СИСТЕМНЫЕ / ОС
+########################################
+.DS_Store
+Thumbs.db
+
+########################################
+# 9. ДОКУМЕНТАЦИЯ
+########################################
+docs/_build/
+site/
+public/
+
+########################################
+# 10. ФРОНТЕНД (МОНОРЕПО)
+########################################
+node_modules/
+*.tsbuildinfo
+yarn-error.log
+.pnp.*
+.parcel-cache/
+dist-ssr/
+
+########################################
+# 11. DATA / ML / ANALYTICS
+########################################
+data/
+datasets/
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.csv
+*.tsv
+*.arrow
+*.orc
+*.joblib
+*.pkl
+*.dill
+*.npz
+*.npy
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.model
+mlruns/
+wandb/
+
+########################################
+# 12. КЭШИ ПАКЕТНЫХ МЕНЕДЖЕРОВ / PIP
+########################################
+pip-wheel-metadata/
+pip-log.txt
+__pypackages__/
+
+########################################
+# 13. DOCKER / КОНТЕЙНЕРЫ
+########################################
+docker-data/
+docker-volume/
+*.tar
+
+########################################
+# 14. СЕКРЕТЫ / ПЕРЕМЕННЫЕ ОКРУЖЕНИЯ
+########################################
+*.env
+*.env.*
+.env.local
+.env.*.local
+!example.env
+!.env.example
+.secrets/
+secrets.json
+
+########################################
+# 15. ПРИЛОЖЕНИЯ (РАЗНОЕ)
+########################################
+.cache/
+cache/
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*.tmp
+
+########################################
+# 16. PYINSTALLER / CX_FREEZE
+########################################
+build/
+dist/
+*.spec
+
+########################################
+# 17. ПРОЧЕЕ
+########################################
+# Локальная история Python REPL
+python_history
+# Если случайно в репо
+.python_history
+
